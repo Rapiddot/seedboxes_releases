@@ -4,44 +4,44 @@ Hash: SHA512
 Origin: Seedboxes
 Label: Seedboxes
 Codename: stable
-Date: Thu, 12 Nov 2026 12:07:14 UTC
+Date: Mon, 21 Dec 2026 14:59:23 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Seedboxes Software Repository
 MD5Sum:
- 0daf1b1c72f91b714164c91af4dc6cb5 568 main/binary-amd64/Packages
- c29eac3a8defec2a361a92ad2a933838 421 main/binary-amd64/Packages.gz
+ 58e2e9f35ba92779066a6316022ed80b 568 main/binary-amd64/Packages
+ 1dcef3c97d14cfbdc9ee83c529927d6a 421 main/binary-amd64/Packages.gz
  fd92e86eca9ceedb620d178ca549f9de 114 main/binary-amd64/Release
- 566dcece58333470eb2c5b8145ee927f 568 main/binary-arm64/Packages
- a5392b9bf6b390ebb8507a0cf76dda48 420 main/binary-arm64/Packages.gz
+ d5053d0f9de82711766db9b2dae26fda 568 main/binary-arm64/Packages
+ cd4d9f9804b7ab24dc839d79e2866286 419 main/binary-arm64/Packages.gz
  20acebd942274e224f25ed1ddf0d2b2d 114 main/binary-arm64/Release
 SHA1:
- 08bf840d1be059c1f9e444c5313f2610ede94acb 568 main/binary-amd64/Packages
- 94db54d4ab64db7e1f4efabd74556c171d36f7d8 421 main/binary-amd64/Packages.gz
+ d2db9a8d8e05e0a1de4f52aa9567d4bd4b2f1ac0 568 main/binary-amd64/Packages
+ 15273d0ccc19afafc52450bd2bc30b7cc6aff780 421 main/binary-amd64/Packages.gz
  0cba5c0c4515c88be957f12b8206fb142063af1c 114 main/binary-amd64/Release
- 05241c4a662bda14c3240ef0810c789838c93fc1 568 main/binary-arm64/Packages
- 851bf2dbb95a410187356671c0a3ac36441379e3 420 main/binary-arm64/Packages.gz
+ e1d7d8fb54b3caa390d4818b5ad64962428ac82b 568 main/binary-arm64/Packages
+ fa74c12e8dc2502368e54ca04ffd46539a050715 419 main/binary-arm64/Packages.gz
  6549f8f34686d51902b1970d63e6fc4f3efbfd28 114 main/binary-arm64/Release
 SHA256:
- 92d16a7999ea610713ff7d5b83f93c08d6ce3340cb535cd2c62cacfdc4fe5920 568 main/binary-amd64/Packages
- 1dccf61d4b96ce46071c58802c9506c785e44f4f461ed8279e714d3d781a33fe 421 main/binary-amd64/Packages.gz
+ f7efecd8cc742ef9ff1616a752a9e06bc6c88cd95b1c79bd7102e17621a20b45 568 main/binary-amd64/Packages
+ 3cc0345fc382a8d1b6a12c007d4182f569d94ef535e2bf59c58626d2836aa671 421 main/binary-amd64/Packages.gz
  b1f64246f89783f849642478b42175d075b4b2fd816b6a1ea34817505263f01b 114 main/binary-amd64/Release
- 0d2eddd92fa9501c6616c2fef2d20e8de9ae2d7d57f8e17bd4a8f0fd49206308 568 main/binary-arm64/Packages
- 953c956fc25e405a25fd3bb2a7fc31bb643fb0027868aa4af463849894f3c04b 420 main/binary-arm64/Packages.gz
+ 1e9c85aae41f12cc387042381e0d7ebfd9ca8c1c63e973aee370a758fe054337 568 main/binary-arm64/Packages
+ fa79d810874409e51dfe276e117b8a06c29578641eecc0b190351b986b86ef5f 419 main/binary-arm64/Packages.gz
  a8e6279a7e9ad912ede463b162178b090906f7d77c683ef05e792859b4551525 114 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEcZ/HOqgwswwEjkAKpBpxxr2T5rIFAmr1q/IACgkQpBpxxr2T
-5rKt0w//YGHf9UC2xcp7WrUp/OXRvEjWXQrgdJKbIRzRci0DHBnWMud3wSh31wXx
-Gi+2bwfcBTxcQaGBNotvc8GF/BITfnBqpsLMax6FiHAFSB6Mo511cbmapN04FIVV
-n0RVMP91DR+9RS34/V/omzd2ukVFzP//ktQVQAFlfAZj2i8KPODcW8A45cFoZqhm
-RM5g55894+LqqeibBDCzrZw6mvfCJh8h6EeSBId0iQTg8uwpG4kEyslt8KiJjdZJ
-gQkHNJC0uU/9ps3l+3ajkbcDZLABcq1FWxrZ7rFKoONZZr8q76tfUNljags05rL8
-N9IVGObnpTshIrT2LQHYJqNBOLF4mgi9DpfGJhPVu8vU/2Zhso1rc57EHeowzI75
-vj9Y50aoY51kQVMVzDK3FC+WDMs4sAlW0MIcMpQoDVaxrIL6n2qxPs45ayV5RIRd
-jRenpuBUz81OFo/zLh53bjMBVvpsSTmUyyA+yYM7pGOC8lpQeu2Qv7DrVKL2fclW
-WQ8ZerEi8xDjFUKbDBrFiHXw1WiSgnltoOlO6HR9KJfR4XqFjSC3Q2ctDUH6i4fC
-Yl+BoinhMkke8Dj4kW9rYPdnFDc7cLaP8ih7dX4l6WRfuzQAvGhcOEKXbHh0rYpF
-rQDivyrHP1ULUHDIpFmQa+lIq9i5324QtveaznVrBf7p6eHrIE4=
-=QEwD
+iQIzBAEBCgAdFiEEcZ/HOqgwswwEjkAKpBpxxr2T5rIFAmspPssACgkQpBpxxr2T
+5rLZZg//TuyidVUC+iyzwwAGZMfVC/ucW3cGC5G9Fay9QxyrsIJwqeqyVT4ry3eW
+Iv+UHV7L+Adwi46YBjujfqQryRWNtMmGvRSS6Nxz4/wboPQGFQLCTL60L/cPXLD/
+5A3lHC1rjdWa8wTWScUbkLzCkcmDFi5+94uUzIUYCBq348rPgT6iMs2R66j5DvTR
+9VP+lhMo0C8VOMF9OLSm+sg/jElm86zf8xyF2aRyzurHBM6Ef6+a2dBCoOk3JRfN
+5JlmqfbmkFKTHdeOwMxsPqSZPd2XbgZ3Xn6wq7vh9iI9f52Cyq7HkX4CquGe+Lkl
+wzVLbBEAHUCPZyJc15qY1byHUDIrZ1oISaZlAtJiCrJu+xzgyA50uIboXnf57giO
+T6l0lHjxzaKzLuDK+3A034RzMsuV5NJt2IK0qLj09rYa9lHDN7mdAXhScZfi67tq
+RhZMCB+fyo967r/B5Nc0MDccYHfukDGvRNE2dD5+nIWOChjKZ6YU+XNcZctJGVUl
+v2Ows9JVxGiK21jFbZu1HB0e29bvaPs0oJbSmyUlhSDPwpj0ZEe+qmRGjVP16mCn
+pnnclWyk68171+YnXDGgdHX11Y7KJRY+8CuxD7JWCWbL2nw+ppjGIdRZWIF/d0Xe
+DlOf9ph9WJgxtrfea+/4P5OCq0NJzV1KODw38Fra5rJT4/oGZYQ=
+=kklJ
 -----END PGP SIGNATURE-----

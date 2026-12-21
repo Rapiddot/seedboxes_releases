@@ -1,5 +1,5 @@
 Package: sbagent
-Version: 2.3.1-1
+Version: 2.4.0-1
 Architecture: arm64
 License: Proprietary
 Maintainer: Rapiddot Hosting Services Ltd. <support@seedboxes.cc>
@@ -8,10 +8,10 @@ Depends: libgtk-4-1, libwebkitgtk-6.0-4
 Homepage: https://seedbucket.seedboxes.cc
 Priority: optional
 Section: net
-Filename: pool/main/s/sbagent/sbagent_2.3.1-1_arm64.deb
-Size: 13108646
-SHA256: fc2a40a36887f0e93e8981b9d906744cf154c4fae488f4af0fed5d1ffd48406d
-SHA1: 9c0dc92254cce0b4455ddfe28fb556f706ec3b9d
-MD5sum: a3ba0fe61cd35fd38b78da413201688d
+Filename: pool/main/s/sbagent/sbagent_2.4.0-1_arm64.deb
+Size: 13079318
+SHA256: 424ec2b8e307fa4a411c61bc3fbca42f867004ecff9b2b214123e33be6c48946
+SHA1: db72edaec9537bded952f3f7752e3acea506cf63
+MD5sum: 748e9cce68a6de0b964c27e5e4a63070
 Description: Manage and monitor your Seedbucket downloads
 

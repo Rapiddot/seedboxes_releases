@@ -1,100 +1,100 @@
 {
-  "version": "2.3.1",
-  "releaseDate": "2026-11-12T12:07:09Z",
+  "version": "2.4.0",
+  "releaseDate": "2026-12-21T14:59:19Z",
   "packages": {
     "windows/amd64": {
       "ui": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-win-amd64.exe",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-win-amd64.exe",
         "checksums": {
-          "sha256": "f72462a0dce0469bbcc7ea72b39149e9e19f4ca7a383eafb6f6c3116d543657d",
-          "sha1": "3a78dd2e65687ba925fb5c16ae845920722a8ea7",
-          "md5": "0c77ba80f9ab060846f2185330295902"
+          "sha256": "425dc6bd5d6a74df49ab79f772c465f88e740440d4b04275b2ee2e2259c7c0a7",
+          "sha1": "9053c40ab057c01f7e067fc6c3c26d9f44d929d1",
+          "md5": "a33012eeb8153ba754c9532e4901c4c3"
         }
       }
     },
     "darwin/universal": {
       "ui": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-darwin-universal.dmg",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-darwin-universal.dmg",
         "checksums": {
-          "sha256": "1cdf3ed21b32245f189ebab2b2294a9002746f762f238e9d1d24326e3f39ed00",
-          "sha1": "6f0c4c82f46992482651b713b8a933f31d544128",
-          "md5": "1eb7eba2bfe2ca3f86b45f3cb8b7e044"
+          "sha256": "a6c192a2309881a0a99c7859b67f234990e48aa8b6ae1c3ecaafec74e4f62f9b",
+          "sha1": "e39cbf444f65a3d77a19c9f7b1ae99e4667e1441",
+          "md5": "c3dad5f2ccb96c2b9ecd5b3cff8ae2dc"
         }
       }
     },
     "linux/amd64": {
       "ui": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-linux-amd64.deb",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-linux-amd64.deb",
         "checksums": {
-          "sha256": "947de0148c904c229fa1682916f32de70575def7f1a52a75296a94b6e03df8e6",
-          "sha1": "fdc89f6c0b3edf033c05f65f5648ddd5cb598fa5",
-          "md5": "f7ea40d7137ccd7c8adc9ff0e70b03e0"
+          "sha256": "eb0ea566f204de3877af70d62eddf0cc80612879291814085f77a0c44e0dae2a",
+          "sha1": "65f179688cf392a3d8fc4d7099c6aba379ded201",
+          "md5": "0ba67e63f0dfc39c5cb78e611ad22206"
         }
       },
       "cli": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-cli-linux-amd64",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-cli-linux-amd64",
         "checksums": {
-          "sha256": "6d90b3791811f297a9ed2c33ed2c2c176c3a71680c753dfdbde2de0dc55f3a10",
-          "sha1": "ceee2b75d5d15eea7514b9a4aad7546291c4672c",
-          "md5": "c172781c929dbc5ae5c3245ed1106421"
+          "sha256": "9d44fafd81cec1c64f241f28a113bfe7bfd2f2b652c68bc4fdabeaa16a9971ac",
+          "sha1": "7261032486f65b4076a2d5c0d9c9004a92a41c79",
+          "md5": "bb16a13ff7450c205d2411a62bc8f17f"
         }
       }
     },
     "linux/arm64": {
       "ui": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-linux-arm64.deb",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-linux-arm64.deb",
         "checksums": {
-          "sha256": "fc2a40a36887f0e93e8981b9d906744cf154c4fae488f4af0fed5d1ffd48406d",
-          "sha1": "9c0dc92254cce0b4455ddfe28fb556f706ec3b9d",
-          "md5": "a3ba0fe61cd35fd38b78da413201688d"
+          "sha256": "424ec2b8e307fa4a411c61bc3fbca42f867004ecff9b2b214123e33be6c48946",
+          "sha1": "db72edaec9537bded952f3f7752e3acea506cf63",
+          "md5": "748e9cce68a6de0b964c27e5e4a63070"
         }
       },
       "cli": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-cli-linux-arm64",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-cli-linux-arm64",
         "checksums": {
-          "sha256": "2fe66aa4cb16c129190fec0ccdc0b7aa4d168642a1433de6301a8eabcd8f8d70",
-          "sha1": "ed092a78811b3bb471104e76483b44e8aab7ce86",
-          "md5": "fd9d3246dc5fcca2446e93a1b65d0a4e"
+          "sha256": "245fca15380f04da016c2479952e6f8e0ec8376624b112e2f98ac0249ae64f88",
+          "sha1": "7d4cffea85139db94d8a486a8635654792f379db",
+          "md5": "13c03d47ed679b511cc37a853bb528ea"
         }
       }
     },
     "linux/386": {
       "cli": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-cli-linux-386",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-cli-linux-386",
         "checksums": {
-          "sha256": "55d8cb01b1ee9ed40507bc28bca2acebbc5b14c2599781f4a02d889ca6639ec6",
-          "sha1": "65da26921104845244ee0deaab381d5f82da3f9c",
-          "md5": "b3ec157bad68a14ebf7e2fa04631871a"
+          "sha256": "e8e54bd9026e3875724efb5562bd9919668925b1b24113ef4a728e7b068c56df",
+          "sha1": "7a7c5c0494edcf1aa0d296f3946a9f81df39454c",
+          "md5": "1ae284c3cb147375e5337b3da478f913"
         }
       }
     },
     "linux/arm": {
       "cli": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-cli-linux-arm",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-cli-linux-arm",
         "checksums": {
-          "sha256": "d5424180b9f5a5b943424d6039ab1cde839f64882398c5049c8420fdfaa22486",
-          "sha1": "d06e9cd22abde6f7a592e9bd017fa83a6eb4952d",
-          "md5": "d908d7c22538aad0aef4ef8b46bd9c84"
+          "sha256": "f4a367f1f36bebb2929967157dcc1225e8e7c860ea5b070169bbb2d875eb0368",
+          "sha1": "ebc5e032b34367f4ffa7257dc27c7dc07e6812e2",
+          "md5": "3c381a28e27ff3c9e6b4325e61697d11"
         }
       }
     },
     "linux/arm-v6": {
       "cli": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-cli-linux-arm-v6",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-cli-linux-arm-v6",
         "checksums": {
-          "sha256": "fa49d762dc40d14f86326aa4f81c5108dbb140ce6385d58be11d8c71ebe4cf01",
-          "sha1": "ffc55d21f8006ef9bd0391700ff394905349f5b1",
-          "md5": "bbc61a18f3a73af6c35139d203ec9ad6"
+          "sha256": "2889c0350d9bffccb01b4022472e4e3fae310b78d3048e4af87f1b57b3f6dfbd",
+          "sha1": "402f3d8ebf3039523765cc01bd4e103fbb26fe5f",
+          "md5": "cc40ae39fd1c7985ac693c0322f40920"
         }
       }
     },
     "linux/arm-v7": {
       "cli": {
-        "url": "https://releases.seedboxes.cc/sbagent/2.3.1/sbagent-cli-linux-arm-v7",
+        "url": "https://releases.seedboxes.cc/sbagent/2.4.0/sbagent-cli-linux-arm-v7",
         "checksums": {
-          "sha256": "d5424180b9f5a5b943424d6039ab1cde839f64882398c5049c8420fdfaa22486",
-          "sha1": "d06e9cd22abde6f7a592e9bd017fa83a6eb4952d",
-          "md5": "d908d7c22538aad0aef4ef8b46bd9c84"
+          "sha256": "f4a367f1f36bebb2929967157dcc1225e8e7c860ea5b070169bbb2d875eb0368",
+          "sha1": "ebc5e032b34367f4ffa7257dc27c7dc07e6812e2",
+          "md5": "3c381a28e27ff3c9e6b4325e61697d11"
         }
       }
     }

@@ -1,0 +1,12 @@
+4f1d5dcb362b0901f7b705a245367ffe  SHA1SUMS
+49c955de4db31a2a46067dd907860f18  SHA256SUMS
+1ae284c3cb147375e5337b3da478f913  sbagent-cli-linux-386
+bb16a13ff7450c205d2411a62bc8f17f  sbagent-cli-linux-amd64
+3c381a28e27ff3c9e6b4325e61697d11  sbagent-cli-linux-arm
+cc40ae39fd1c7985ac693c0322f40920  sbagent-cli-linux-arm-v6
+3c381a28e27ff3c9e6b4325e61697d11  sbagent-cli-linux-arm-v7
+13c03d47ed679b511cc37a853bb528ea  sbagent-cli-linux-arm64
+c3dad5f2ccb96c2b9ecd5b3cff8ae2dc  sbagent-darwin-universal.dmg
+0ba67e63f0dfc39c5cb78e611ad22206  sbagent-linux-amd64.deb
+748e9cce68a6de0b964c27e5e4a63070  sbagent-linux-arm64.deb
+a33012eeb8153ba754c9532e4901c4c3  sbagent-win-amd64.exe
